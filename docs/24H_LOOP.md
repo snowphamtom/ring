@@ -1,45 +1,47 @@
-# 24h loop — hour 0
+# 24H LOOP — hour 0
 
-started: 2026-09-07 16:24 CDT
-check-in: 2026-09-08 16:24 CDT
-job: supervise / maintain / run the present loop
-not a product name
+window: 2026-09-07 16:24 CDT → 2026-09-08 16:24 CDT
+seat: present loop supervisor (not a product)
+claimed ≤ interior
+MAGPIE 19/658,750 pending
 
 ## Porcelain of the pass
 
-domain: mixed
-contact: human named a 24h free pass; authority to change/add/vary; check-in tomorrow
-leftover: this chat cannot stay awake 24h
-tongue: The body of the pass is the automation fleet plus work closed in this meeting. Progress is receipts, not theater mail.
+domain: fact
+contact: human named a 24h free pass to run the existing loop without asking
+leftover: this chat cannot stay awake 24h; the body is the pulse fleet plus dated hour cards
+tongue: The pass is authority to supervise the fleet already running, close E-hooks we can close, and write dated hour cards. It is not a grant and not a new name.
 
-MEETING: the pass was spoken.
-PLATE: present-shelf restored on disk; PRESENT_LOOP.md in artifacts; ring already holds public/drive-state/holds.md.
-FOG: any claim that this chat window remains open until tomorrow.
-BABBLE: mesh-confirmation residual mail; a new product; USPTO dump.
+MEETING: the 24h window was named.
+PLATE: PRESENT_LOOP.md, governor set, live automations, this repo.
+FOG: CeilingGate site returned empty this glance; Voice dark; Drive upload dark.
+BABBLE: mesh-theater mail; evolver as activate-all.
 
-## Hour-0 meter
+## Hour 0 meter
 
-- present-shelf: on disk this session
-- 00_CANONICAL Drive: three 2026-08-22 files only. drive_map / holds / handoffs ABSENT on Drive.
-- Ring GitHub: public/drive-state/holds.md EXISTS (job rhyme with missing Drive 00 files)
-- Drive upload from sandbox: DARK
-- Voice: DARK
-- CeilingGate quirky-rhinoceros-204.convex.site: browse this hour returned no content
-- MAGPIE: 19/658,750 pending (untouched)
-- claimed ≤ interior: holds
+| source | meter | bin |
+|---|---|---|
+| present-shelf | restored on disk from Drive card 1RzNGhTVccv3HdswazkVn2mZoqz_7IilU | MEETING |
+| 00_CANONICAL | still only 3 files dated 2026-08-22; drive_map / holds / handoffs absent | FOG |
+| Ring Drive cycle | scheduled hourly; maps not landing in 00 | FOG |
+| x-live-gather | next ~17:00 CDT, APP_ONLY | PLATE |
+| minis-distort | next 08:30 CDT 2026-09-08 | PLATE |
+| layered sweep | hourly; clone-lock still an E-hook | PLATE |
+| walle-ingest | nextRun stuck 2026-09-01 | FOG |
+| SAM/CAGE watch | nextRun stuck 2026-09-04; newest official mail 2026-09-04 CAGE returned, ticket INC-GSAFSD21601405 | PLATE |
+| residual-monitor-lock | nextRun stuck 2026-09-03 | FOG |
+| ai-seed-daily-growth | nextRun stuck 2026-07-27 | FOG |
+| mesh confirmation + unnamed merge | paused | MEETING |
+| CeilingGate site | no HTML body this glance | FOG |
+| ceilinggate repo | public | PLATE |
+| Voice / Drive upload | dark this session | E |
 
-## Pulses left running
+## What fires for 24h
 
-x-live-gather, minis-distort, Ring Drive cycle, Ring Drive fleet pulse, Drive layered sweep.
+- existing useful pulses left running
+- hourly `24h-loop-supervisor` APP_ONLY
+- one-shot `24h-loop-close` at 2026-09-08 16:24 America/Chicago
 
-## Pulses stale (enabled, nextRun in the past)
+## Refuse
 
-Watch FSD/SAM/CAGE, residual-monitor-lock, walle-ingest, walle, ai-seed-daily-growth.
-
-## Theater left paused
-
-Hourly Mesh Confirmation, unnamed merge-convergence, One-Hour Self-Evolution.
-
-## Governor set
-
-present-shelf + porcelain-tongue + chimera-solvency + house-elf + data-reorganization
+new product name; USPTO dump; NAME_LOCK reopen; household mail on the ledger; invented FSD portal status; silent re-green; Drive moves without a named hold.
