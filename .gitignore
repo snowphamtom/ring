@@ -1,0 +1,17 @@
+node_modules
+.vercel
+.output
+.tanstack
+dist
+*.log
+.DS_Store
+.env
+.env.*
+screenshots
+.grok
+.nitro
+node_modules/.nitro
+artifacts
+AGENTS.md
+AGENTS.project.md
+.project_id
