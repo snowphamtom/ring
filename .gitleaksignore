@@ -1,0 +1,3 @@
+# Verified false positives for gitleaks (gitleaks/gitleaks, MIT, 5f6ec56). Reviewed 2026-12-15 by Overwatch:
+# localStorage key names, public test vectors, expired short-lived tokens in archived pages. Fingerprints only; no values.
+87ff1503f49050deb072225cd31ae2ea986ffda1:src/lib/auth/preview.ts:generic-api-key:20

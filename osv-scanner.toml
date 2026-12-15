@@ -1,0 +1,26 @@
+# Time-boxed, reasoned ignores for osv-scanner (format: google/osv-scanner docs,
+# Apache-2.0, commit 287ee96; written fresh). Each entry was checked against the
+# advisory's own "Am I affected?" conditions on 2026-12-15. Re-check by ignoreUntil,
+# or sooner when the app template moves better-auth to >=1.7.7.
+# ring's auth (src/lib/auth/server.ts) enables only the genericOAuth plugin, no
+# rateLimit/secondaryStorage config (rate limits stay in memory), Kysely on Postgres.
+
+[[IgnoredVulns]]
+id = "GHSA-965c-763c-88jm"
+ignoreUntil = 2027-03-15T00:00:00Z
+reason = "Needs the Magic Link plugin; ring does not enable magicLink."
+
+[[IgnoredVulns]]
+id = "GHSA-r4xp-prcw-77qf"
+ignoreUntil = 2027-03-15T00:00:00Z
+reason = "Needs the OAuth Proxy plugin; ring does not enable oAuthProxy."
+
+[[IgnoredVulns]]
+id = "GHSA-q84f-53jg-9ppm"
+ignoreUntil = 2027-03-15T00:00:00Z
+reason = "Needs the deviceAuthorization plugin; ring does not enable it."
+
+[[IgnoredVulns]]
+id = "GHSA-44jh-23m7-hpcf"
+ignoreUntil = 2027-03-15T00:00:00Z
+reason = "Needs rate-limit records stored in the database; ring sets no rateLimit storage, so the default in-memory store is used."
